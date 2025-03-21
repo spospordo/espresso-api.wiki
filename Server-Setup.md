@@ -9,7 +9,7 @@ sudo apt install -y nodejs npm
 ## Clone repository
 clone the project into the directory of your choosing. /home/pi or /home/<username> works great. 
 
-git clone https://github.com/yourusername/yourrepo.git .
+git clone https://github.com/spospordo/espresso-api.git .
 
 ## Install dependencies
 npm install
@@ -18,13 +18,14 @@ npm install
 
 Create a new service file in the /etc/systemd/system/ directory:
 ```
-sudo nano /etc/systemd/system/my-node-app.service
+sudo nano /etc/systemd/system/espresso-api.service
 
 ```
 
 ## Edit the Service File:
 
 Add the following content to the file, replacing yourusername with your username and my-node-app with your app name:
+(your username could be 'pi'>
 
 ```
 [Unit]
@@ -32,8 +33,8 @@ Description=My Node.js App
 After=network.target
 
 [Service]
-ExecStart=/usr/bin/node /home/pi/my-node-app/server.js
-WorkingDirectory=/home/pi/my-node-app
+ExecStart=/usr/bin/node /home/<yourusername>/espresso-api/server.js
+WorkingDirectory=/home/<yourusername>/espresso-api
 Restart=always
 User=pi
 Group=pi
@@ -66,28 +67,28 @@ sudo systemctl daemon-reload
 
 Now, start the service with the following command:
 ```
-sudo systemctl start my-node-app
+sudo systemctl start espresso-api
 ```
 ##  Enable the Service to Start on Boot
 
 If you want the service to start automatically whenever the Raspberry Pi boots up, run the following command:
 ```
-sudo systemctl enable my-node-app
+sudo systemctl enable espresso-api
 ```
 ## Check the Service Status
 
 To ensure the service is running correctly, check its status:
 ```
-sudo systemctl status my-node-app
+sudo systemctl status espresso-api
 ```
 ## Logs for the Service
 
 To view the logs of your Node.js app, use journalctl:
 ```
-sudo journalctl -u my-node-app
+sudo journalctl -u espresso-api
 ```
 Other Commands: 
 ```
-sudo systemctl stop my-node-app
-sudo systemctl restart my-node-app
+sudo systemctl stop espresso-api
+sudo systemctl restart espresso-api
 ```
