@@ -1,7 +1,7 @@
 Here's how I set up Home Assistant to make changes to the espresso recipe values. I only run Home assistant locally, and you can probably reuse the Post commands in other implementations. 
 
 ### Create input_text helpers for each value
-It's tedeous, but you have to create like 30 input texts to store the values in home assistant. Use the names from the rest command. Ex weight1, grind1, tempIn1, etc...)
+It's tedious, but you have to create like 30 input texts to store the values in home assistant. Use the names from the rest command. Ex weight1, grind1, tempIn1, etc...)
 
 ### Copy the below Rest Command into Home Assistant configurations.yaml
 ```
