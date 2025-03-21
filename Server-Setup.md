@@ -1,6 +1,6 @@
 # Running server.js as a service
 
-##install node.js
+## install node.js
 ```
 sudo apt update
 sudo apt install -y nodejs npm
