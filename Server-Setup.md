@@ -8,12 +8,13 @@ sudo apt install -y nodejs npm
 
 ## Clone repository
 clone the project into the directory of your choosing. /home/pi or /home/<username> works great. 
-
-git clone https://github.com/spospordo/espresso-api.git .
-
+```
+git clone https://github.com/spospordo/espresso-api.git 
+```
 ## Install dependencies
+```
 npm install
-
+```
 ## Create the Service File:
 
 Create a new service file in the /etc/systemd/system/ directory:
