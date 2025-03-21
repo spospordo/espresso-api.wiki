@@ -1,6 +1,7 @@
 Here's how I set up Home Assistant to make changes to the espresso recipe values. I only run Home assistant locally, and you can probably reuse the Post commands in other implementations. 
 
 ### Copy the below Rest Command into Home Assistant configurations.yaml
+```
 #espresso website API calls
 rest_command:
   update_espresso:
@@ -36,3 +37,4 @@ rest_command:
     "roastDate2": "{{ states(''input_text.roastDate2'') }}",
     "roastDate3": "{{ states(''input_text.roastDate3'') }}"
     }'
+```
