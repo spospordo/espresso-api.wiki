@@ -13,7 +13,7 @@ git clone https://github.com/spospordo/espresso-api.git
 ```
 ## Install dependencies
 ```
-npm install
+npm install axios cheerio node-cron
 ```
 ## Create the Service File:
 
