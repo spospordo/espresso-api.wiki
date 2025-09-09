@@ -13,7 +13,7 @@ git clone https://github.com/spospordo/espresso-api.git
 ```
 ## Install dependencies
 ```
-npm install axios cheerio node-cron fs sharp
+npm install axios cheerio node-cron fs sharp express
 ```
 ## Create the Service File:
 
